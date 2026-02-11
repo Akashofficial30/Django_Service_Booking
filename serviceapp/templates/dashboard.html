@@ -92,6 +92,13 @@
                                 <span class="badge bg-secondary">{{ b.status }}</span>
                             {% endif %}
                         </td>
+                         <td>
+        <a href="{% url 'booking_detail' b.id %}" 
+           class="btn btn-sm btn-primary">
+            View Details
+        </a>
+    </td>
+</tr>
                     </tr>
                 {% empty %}
                     <tr>

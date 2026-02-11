@@ -18,6 +18,9 @@ from .models import Vehicle, ServiceBooking
 from .models import Vehicle, ServiceBooking
 from django.contrib.auth.decorators import login_required
 from django.utils import timezone
+from django.shortcuts import render, get_object_or_404
+from .models import ServiceBooking
+
 
 # @login_required
 # def dashboard(request):
@@ -175,3 +178,11 @@ def dashboard(request):
         'pending_services': pending_services,
     }
     return render(request, 'dashboard.html', context)
+
+
+# from django.shortcuts import render, get_object_or_404
+# from .models import ServiceBooking
+
+def booking_detail(request, id):
+    booking = get_object_or_404(ServiceBooking, id=id)
+    return render(request, 'booking_detail.html', {'booking': booking})
