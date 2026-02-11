@@ -1,0 +1,110 @@
+/* Body style */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Background animated circles */
+body::before {
+    content: '';
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    top: -50px;
+    left: -50px;
+    animation: float 6s ease-in-out infinite alternate;
+}
+
+body::after {
+    content: '';
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    bottom: -50px;
+    right: -50px;
+    animation: float 8s ease-in-out infinite alternate-reverse;
+}
+
+@keyframes float {
+    0% { transform: translateY(0) translateX(0); }
+    50% { transform: translateY(20px) translateX(20px); }
+    100% { transform: translateY(0) translateX(0); }
+}
+
+/* Card box */
+.card-form {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    padding: 40px;
+    max-width: 450px;
+    width: 100%;
+    position: relative;
+    z-index: 1;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Headings */
+.card-form h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+    font-weight: 600;
+}
+
+/* Input fields */
+.card-form .form-control {
+    border-radius: 10px;
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    transition: all 0.3s ease;
+}
+
+.card-form .form-control:focus {
+    box-shadow: 0 0 8px rgba(37, 117, 252, 0.5);
+    border-color: #2575fc;
+}
+
+/* Buttons */
+.card-form .btn-success {
+    border-radius: 10px;
+    padding: 10px;
+    background: linear-gradient(90deg, #6a11cb, #2575fc);
+    border: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.card-form .btn-success:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(37, 117, 252, 0.5);
+}
+
+/* Links */
+.card-form p a {
+    color: #2575fc;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.card-form p a:hover {
+    text-decoration: underline;
+}
+
+/* Fade in animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}

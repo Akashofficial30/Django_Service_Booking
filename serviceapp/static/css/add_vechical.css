@@ -1,0 +1,80 @@
+/* Animated Background */
+.background-animation {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    overflow: hidden;
+}
+
+.background-animation::before, .background-animation::after {
+    content: '';
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 50%;
+    animation: float 10s infinite ease-in-out alternate;
+}
+
+.background-animation::after {
+    width: 200px;
+    height: 200px;
+    animation-duration: 12s;
+    top: 10%;
+    left: 70%;
+}
+
+@keyframes float {
+    0% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-50px) rotate(45deg); }
+    100% { transform: translateY(0px) rotate(0deg); }
+}
+
+/* Glassmorphism Card */
+.glass-card {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    padding: 40px;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+}
+
+/* Form Floating Inputs */
+.form-floating>.form-control, .form-floating>.form-select {
+    background: rgba(255,255,255,0.1);
+    color: #fff;
+    border: none;
+    padding: 1.5rem 1rem 0.5rem 1rem;
+}
+
+.form-floating>.form-control:focus, .form-floating>.form-select:focus {
+    background: rgba(255,255,255,0.2);
+    box-shadow: 0 0 10px rgba(255,255,255,0.3);
+    color: #fff;
+}
+
+/* Floating labels */
+.form-floating>label {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* Button Gradient Animation */
+.btn-gradient {
+    background: linear-gradient(90deg, #ff6a00, #ee0979);
+    border: none;
+    color: #fff;
+    font-weight: 600;
+    transition: 0.4s;
+}
+
+.btn-gradient:hover {
+    background: linear-gradient(90deg, #ee0979, #ff6a00);
+    transform: scale(1.05);
+}

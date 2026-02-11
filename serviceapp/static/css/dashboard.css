@@ -1,0 +1,42 @@
+/* Navbar custom style */
+.navbar-custom {
+    background: linear-gradient(90deg, #6a11cb, #2575fc);
+    padding: 15px 0;
+}
+
+/* Dashboard cards */
+.card-dashboard {
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-dashboard:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+}
+
+/* Bookings table */
+.table-hover tbody tr:hover {
+    background: rgba(37, 117, 252, 0.1);
+    transition: 0.3s;
+}
+
+/* Cards icons */
+.card-dashboard i {
+    transition: transform 0.3s ease;
+}
+
+.card-dashboard:hover i {
+    transform: scale(1.3);
+}
+
+/* Background gradient for body */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #e0eafc, #cfdef3);
+}
+
+/* Card shadow for bookings table */
+.card {
+    border-radius: 15px;
+}
